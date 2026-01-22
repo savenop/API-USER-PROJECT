@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+#done {
+    box-shadow: 3px 3px 4px rgb(9, 9, 9), -1px -1px 3px rgb(59, 59, 59) ;
+}
+
